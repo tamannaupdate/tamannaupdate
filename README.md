@@ -1,19 +1,19 @@
 <div align="center">
 
-<!-- PREMIUM SPIDER WEB HEADER -->
+<!-- DARK BAT ANIMATED HEADER -->
 
 <img src="assets/header.svg" width="100%"/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090003,50:8b0015,100:ff173c&height=130&section=header&animation=twinkling" width="100%"/>
 
-<!-- ANIMATED DP -->
+<!-- ORIGINAL ANIMATED DP -->
 
 <a href="https://github.com/tamannaupdate">
   <img src="assets/tamanna-dp.gif" width="350" alt="TAMANNA UPDATE"/>
 </a>
 
 <h1>
-  🕷️ 𝐓𝚫𝐌𝚫𝐍𝐍𝚫 𝐔𝐏𝐃𝚫𝐓𝚵 🕷️
+  🦇 𝐓𝚫𝐌𝚫𝐍𝐍𝚫 𝐔𝐏𝐃𝚫𝐓𝚵 🦇
 </h1>
 
 <h3>
@@ -24,7 +24,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=24&duration=2500&pause=700&color=FF173C&center=true&vCenter=true&width=800&lines=WELCOME+TO+TAMANNA+UPDATE;TELEGRAM+BOT+DEVELOPER;CREATIVE+WEB+DESIGNER;TURNING+IDEAS+INTO+REALITY"/>
 
-<!-- 3D SPIDER WEB ENERGY CORE -->
+<!-- 3D DARK BAT ENERGY CORE -->
 
 <img src="assets/3d-rgb-motion.svg" width="100%"/>
 
@@ -64,11 +64,11 @@
 
 <img src="assets/rgb-divider.svg" width="100%"/>
 
-<!-- ULTRA PREMIUM TELEGRAM BUTTONS -->
+<!-- ULTRA 3D DARK BAT TELEGRAM BUTTONS -->
 
 <h2>🌐 𝐂𝜪𝐍𝐍𝚵𝐂𝐓 𝐖𝚰𝐓𝐇 𝐌𝚵</h2>
 
-<!-- BUTTON 01 -->
+<!-- BAT BUTTON 01 -->
 
 <p align="center">
   <a href="https://t.me/l_HEART_BEAT_l">
@@ -76,7 +76,7 @@
   </a>
 </p>
 
-<!-- BUTTON 02 -->
+<!-- BAT BUTTON 02 -->
 
 <p align="center">
   <a href="https://t.me/+PvgKGe1T-fY4YzI1">
@@ -84,7 +84,7 @@
   </a>
 </p>
 
-<!-- BUTTON 03 -->
+<!-- BAT BUTTON 03 -->
 
 <p align="center">
   <a href="https://t.me/TamannaUpdate">
@@ -92,7 +92,7 @@
   </a>
 </p>
 
-<!-- BUTTON 04 -->
+<!-- BAT BUTTON 04 -->
 
 <p align="center">
   <a href="https://t.me/AccessStores">
@@ -100,7 +100,7 @@
   </a>
 </p>
 
-<!-- EXTRA LASER AND WEB EFFECT -->
+<!-- EXTRA DARK BAT LASER ANIMATION -->
 
 <img src="assets/rgb-divider.svg" width="100%"/>
 
@@ -113,7 +113,7 @@
 <img src="assets/footer.svg" width="100%"/>
 
 <h3>
-⚡ 𝐃𝚵𝐕𝚵𝐋𝜪𝐏𝚵𝐃 𝐁𝐘 𝚮 𝛆 ⋏ 𝐫 𝛕 𝐁 𝛆 ⋏ 𝛕 ⚡
+  ⚡ 𝐃𝚵𝐕𝚵𝐋𝜪𝐏𝚵𝐃 𝐁𝐘 𝚮 𝛆 ⋏ 𝐫 𝛕 𝐁 𝛆 ⋏ 𝛕 ⚡
 </h3>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:090003,50:ff173c,100:8b0015&height=150&section=footer&animation=twinkling" width="100%"/>
